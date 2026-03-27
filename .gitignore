@@ -1,0 +1,8 @@
+build/
+debug/
+release/
+*.o
+*.exe
+*.app
+.qmake.stash
+*.user
